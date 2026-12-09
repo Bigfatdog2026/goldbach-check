@@ -1,0 +1,7 @@
+independent primes <= 1e6: 78498 last: 999983
+missing: 0
+max minimal prime p: 523 at evens: [503222]
+  503222 = 523 + 502699; partner prime? True
+523 is prime? True | sqrt(503222)=709.00
+smaller candidate primes count: 98 largest: 521
+all smaller fail: True | 503222-p for p=2: 503220
